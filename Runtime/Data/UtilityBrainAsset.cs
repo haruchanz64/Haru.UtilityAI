@@ -19,7 +19,7 @@ namespace Haru.UtilityAI.Runtime.Data
     /// <summary>
     /// Reusable ScriptableObject defining a Utility AI brain's behaviors, selection policy, and hysteresis settings.
     /// </summary>
-    [CreateAssetMenu(fileName = "NewUtilityBrain", menuName = "Haru/UtilityAI/Utility Brain", order = 0)]
+    [CreateAssetMenu(fileName = "NewUtilityBrain", menuName = "UtilityAI/Utility Brain", order = 0)]
     public sealed class UtilityBrainAsset : ScriptableObject
     {
         /// <summary>Optional designer notes describing the brain's role and expected blackboard keys.</summary>
