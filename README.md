@@ -1,6 +1,6 @@
 # UtilityAIEngine
 
-Modular Utility AI runtime engine and UI Toolkit workbench for Unity 6. It pairs a pure-C# scoring engine (`UtilityScorer` and `UtilityBrainRunner`) with a `UtilityAIAgent` component, parametric response curves, a typed Blackboard, an EditMode What-If Simulator, and a Play Mode Live Runtime Debugger with JSON/CSV trace export.
+Modular Utility AI runtime engine and UI Toolkit workbench for Unity. It pairs a pure-C# scoring engine (`UtilityScorer` and `UtilityBrainRunner`) with a `UtilityAIAgent` component, parametric response curves, a typed Blackboard, an EditMode What-If Simulator, and a Play Mode Live Runtime Debugger with JSON/CSV trace export.
 
 ## Features
 

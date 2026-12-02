@@ -2,7 +2,7 @@
   "name": "com.haruchanz64.utility-ai-engine",
   "version": "2.0.0",
   "displayName": "UtilityAIEngine",
-  "description": "Utility AI runtime engine for Unity 6 with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit workbench debugger.",
+  "description": "Utility AI runtime engine for Unity with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit workbench debugger.",
   "unity": "6000.0",
   "license": "MIT",
   "keywords": [
