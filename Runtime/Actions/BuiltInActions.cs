@@ -1,8 +1,8 @@
 using System;
 using UnityEngine;
-using UtilityAIEngine.Runtime.Core;
+using Haru.UtilityAI.Runtime.Core;
 
-namespace UtilityAIEngine.Runtime.Actions
+namespace Haru.UtilityAI.Runtime.Actions
 {
     /// <summary>
     /// Timed idle action that stays <see cref="UtilityActionStatus.Running"/> until <see cref="Duration"/> seconds elapse, then completes.

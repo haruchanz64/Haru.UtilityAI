@@ -1,8 +1,8 @@
 using UnityEngine;
 using UnityEngine.UIElements;
-using UtilityAIEngine.Runtime.Core;
+using Haru.UtilityAI.Runtime.Core;
 
-namespace UtilityAIEngine.Editor.UI
+namespace Haru.UtilityAI.Editor.UI
 {
     /// <summary>
     /// GPU-accelerated UI Toolkit Painter2D graph displaying a [0..1] ResponseCurve with an optional live probe crosshair.

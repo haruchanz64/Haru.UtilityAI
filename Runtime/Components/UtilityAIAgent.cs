@@ -2,11 +2,11 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
-using UtilityAIEngine.Runtime.Core;
-using UtilityAIEngine.Runtime.Data;
-using UtilityAIEngine.Runtime.Engine;
+using Haru.UtilityAI.Runtime.Core;
+using Haru.UtilityAI.Runtime.Data;
+using Haru.UtilityAI.Runtime.Engine;
 
-namespace UtilityAIEngine.Runtime.Components
+namespace Haru.UtilityAI.Runtime.Components
 {
     /// <summary>
     /// Inspector-serialized initial float entry seeded into an agent's <see cref="UtilityBlackboard"/> on initialization.

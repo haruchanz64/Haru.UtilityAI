@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
-using UtilityAIEngine.Runtime.Core;
+using Haru.UtilityAI.Runtime.Core;
 
-namespace UtilityAIEngine.Runtime.Data
+namespace Haru.UtilityAI.Runtime.Data
 {
     /// <summary>
     /// Strategy used to reduce multiple consideration curve outputs into a single [0..1] base utility score.

@@ -1,13 +1,13 @@
 using System.Collections.Generic;
 using NUnit.Framework;
 using UnityEngine;
-using UtilityAIEngine.Editor.Export;
-using UtilityAIEngine.Runtime.Considerations;
-using UtilityAIEngine.Runtime.Core;
-using UtilityAIEngine.Runtime.Data;
-using UtilityAIEngine.Runtime.Engine;
+using Haru.UtilityAI.Editor.Export;
+using Haru.UtilityAI.Runtime.Considerations;
+using Haru.UtilityAI.Runtime.Core;
+using Haru.UtilityAI.Runtime.Data;
+using Haru.UtilityAI.Runtime.Engine;
 
-namespace UtilityAIEngine.Tests
+namespace Haru.UtilityAI.Tests
 {
     public sealed class UtilityScorerAndRunnerTests
     {

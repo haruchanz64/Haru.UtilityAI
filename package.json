@@ -1,8 +1,8 @@
 {
-  "name": "com.haruchanz64.utility-ai-engine",
+  "name": "com.haruchanz64.utilityai",
   "version": "2.0.0",
-  "displayName": "UtilityAIEngine",
-  "description": "Utility AI runtime engine for Unity with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit workbench debugger.",
+  "displayName": "Haru UtilityAI",
+  "description": "Unity Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger.",
   "unity": "6000.0",
   "license": "MIT",
   "keywords": [
@@ -21,8 +21,8 @@
   },
   "samples": [
     {
-      "displayName": "Survival Guard AI Demo",
-      "description": "Custom TypeCache-discovered considerations/actions and a menu command to generate a ready-to-test Guard UtilityBrainAsset.",
+      "displayName": "Haru UtilityAI",
+      "description": "Unity Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger.",
       "path": "Samples~/SurvivalGuardDemo"
     }
   ]

@@ -1,10 +1,10 @@
 using UnityEditor;
 using UnityEngine;
-using UtilityAIEngine.Editor.UI;
-using UtilityAIEngine.Runtime.Components;
-using UtilityAIEngine.Runtime.Data;
+using Haru.UtilityAI.Editor.UI;
+using Haru.UtilityAI.Runtime.Components;
+using Haru.UtilityAI.Runtime.Data;
 
-namespace UtilityAIEngine.Editor.Inspectors
+namespace Haru.UtilityAI.Editor.Inspectors
 {
     /// <summary>
     /// Custom Inspector for <see cref="UtilityBrainAsset"/> adding a shortcut button to open the asset in <see cref="UtilityAIWorkbenchWindow"/>.

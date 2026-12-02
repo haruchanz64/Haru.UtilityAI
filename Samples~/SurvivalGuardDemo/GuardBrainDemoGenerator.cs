@@ -2,13 +2,13 @@
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
-using UtilityAIEngine.Editor.UI;
-using UtilityAIEngine.Runtime.Actions;
-using UtilityAIEngine.Runtime.Considerations;
-using UtilityAIEngine.Runtime.Core;
-using UtilityAIEngine.Runtime.Data;
+using Haru.UtilityAI.Editor.UI;
+using Haru.UtilityAI.Runtime.Actions;
+using Haru.UtilityAI.Runtime.Considerations;
+using Haru.UtilityAI.Runtime.Core;
+using Haru.UtilityAI.Runtime.Data;
 
-namespace UtilityAIEngine.Samples.SurvivalGuard
+namespace Haru.UtilityAI.Samples.SurvivalGuard
 {
     /// <summary>
     /// Editor utility generating a ready-to-inspect Survival Guard <see cref="UtilityBrainAsset"/> with four configured behaviors.
@@ -18,7 +18,7 @@ namespace UtilityAIEngine.Samples.SurvivalGuard
         /// <summary>
         /// Prompts for an asset path, creates the Survival Guard demo brain asset, and opens it in <see cref="UtilityAIWorkbenchWindow"/>.
         /// </summary>
-        [MenuItem("Tools/HaruChanZ64/AI/UtilityAIEngine/Create Survival Guard Demo Brain", false, 101)]
+        [MenuItem("Tools/Haru/AI/UtilityAIEngine/Create Survival Guard Demo Brain", false, 101)]
         public static void CreateDemoBrain()
         {
             var path = EditorUtility.SaveFilePanelInProject(

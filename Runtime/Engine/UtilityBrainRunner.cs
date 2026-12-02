@@ -1,9 +1,9 @@
 using System;
 using UnityEngine;
-using UtilityAIEngine.Runtime.Core;
-using UtilityAIEngine.Runtime.Data;
+using Haru.UtilityAI.Runtime.Core;
+using Haru.UtilityAI.Runtime.Data;
 
-namespace UtilityAIEngine.Runtime.Engine
+namespace Haru.UtilityAI.Runtime.Engine
 {
     /// <summary>
     /// Stateful runtime runner that evaluates a <see cref="UtilityBrainAsset"/> on cadence,
