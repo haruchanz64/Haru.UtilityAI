@@ -1,8 +1,8 @@
 using System;
 using UnityEngine;
-using Haru.UtilityAI.Runtime.Core;
+using UtilityAI.Runtime.Core;
 
-namespace Haru.UtilityAI.Runtime.Considerations
+namespace UtilityAI.Runtime.Considerations
 {
     /// <summary>
     /// Reads a float or int key from the Blackboard and normalizes it from [<see cref="MinValue"/>..<see cref="MaxValue"/>] to [0..1].

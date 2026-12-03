@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Haru.UtilityAI.Runtime.Data
+namespace UtilityAI.Runtime.Data
 {
     /// <summary>
     /// Candidate selection policy applied after all eligible behaviors have been scored.

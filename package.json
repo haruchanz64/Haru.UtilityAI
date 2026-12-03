@@ -1,7 +1,7 @@
 {
   "name": "com.haruchanz64.utilityai",
   "version": "2.0.0",
-  "displayName": "Haru UtilityAI",
+  "displayName": "UtilityAI",
   "description": "Unity Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger.",
   "unity": "6000.0",
   "license": "MIT",
@@ -21,7 +21,7 @@
   },
   "samples": [
     {
-      "displayName": "Haru UtilityAI",
+      "displayName": "UtilityAI",
       "description": "Unity Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger.",
       "path": "Samples~/SurvivalGuardDemo"
     }

@@ -1,4 +1,4 @@
-# Haru.UtilityAI
+# UtilityAI
 
 Modular Utility AI runtime engine and UI Toolkit workbench for Unity. It pairs a pure-C# scoring engine (`UtilityScorer` and `UtilityBrainRunner`) with a `UtilityAIAgent` component, parametric response curves, a typed Blackboard, an EditMode What-If Simulator, and a Play Mode Live Runtime Debugger with JSON/CSV trace export.
 
@@ -29,7 +29,7 @@ Modular Utility AI runtime engine and UI Toolkit workbench for Unity. It pairs a
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/Haru.UtilityAI.git
+https://github.com/haruchanz64/UtilityAI.git
 ```
 
 ### Local package
@@ -39,7 +39,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.utilityai": "file:../Plugins/Haru.UtilityAI"
+    "com.haruchanz64.utilityai": "file:../Plugins/UtilityAI"
   }
 }
 ```
@@ -50,7 +50,7 @@ Add the package path to `Packages/manifest.json`:
    - To inspect a complete four-behavior example right away, import the **Survival Guard AI Demo** sample from Package Manager and run **Tools > UtilityAI > Create Survival Guard Demo Brain**.
 2. In **Authoring & Curves**, add behaviors, assign a `UtilityActionBase`, add considerations, and tune each `ResponseCurve` using the live `Painter2D` preview and `Preview Input X` slider.
 3. Switch to **What-If Simulator** to drag Blackboard sliders and toggles in Edit Mode and verify which behavior wins across edge cases.
-4. Attach `UtilityAIAgent` (from `Haru.UtilityAI.Runtime.Components`) to a scene GameObject, assign your `UtilityBrainAsset`, and optionally seed **Initial Blackboard Facts** (`initialFloats` and `initialBools`) or assign `Default Target`.
+4. Attach `UtilityAIAgent` (from `UtilityAI.Runtime.Components`) to a scene GameObject, assign your `UtilityBrainAsset`, and optionally seed **Initial Blackboard Facts** (`initialFloats` and `initialBools`) or assign `Default Target`.
 5. Enter Play Mode and open **Live Runtime Debugger** (or click **Open Live Runtime Debugger** in the `UtilityAIAgent` Inspector) to inspect live ticks, pause/step execution, scrub history, or export JSON/CSV traces.
 
 ## Core concepts
@@ -86,7 +86,7 @@ Subclass `UtilityConsiderationBase` with `[Serializable]`. The Workbench discove
 ```csharp
 using System;
 using UnityEngine;
-using Haru.UtilityAI.Runtime.Core;
+using UtilityAI.Runtime.Core;
 
 [Serializable]
 public sealed class StaminaRatioConsideration : UtilityConsiderationBase
@@ -114,7 +114,7 @@ Subclass `UtilityActionBase` with `[Serializable]` and store per-agent mutable s
 ```csharp
 using System;
 using UnityEngine;
-using Haru.UtilityAI.Runtime.Core;
+using UtilityAI.Runtime.Core;
 
 [Serializable]
 public sealed class ReloadWeaponAction : UtilityActionBase
@@ -158,8 +158,8 @@ Attach a component implementing `IUtilityTargetProvider` to the same GameObject 
 
 ```csharp
 using UnityEngine;
-using Haru.UtilityAI.Runtime.Components;
-using Haru.UtilityAI.Runtime.Core;
+using UtilityAI.Runtime.Components;
+using UtilityAI.Runtime.Core;
 
 [RequireComponent(typeof(UtilityAIAgent))]
 public sealed class GuardSensors : MonoBehaviour, IUtilityTargetProvider
@@ -203,9 +203,9 @@ public sealed class GuardSensors : MonoBehaviour, IUtilityTargetProvider
 Use `UtilityBrainRunner` directly without a `MonoBehaviour` for simulations, server ticks, or EditMode tests:
 
 ```csharp
-using Haru.UtilityAI.Runtime.Core;
-using Haru.UtilityAI.Runtime.Data;
-using Haru.UtilityAI.Runtime.Engine;
+using UtilityAI.Runtime.Core;
+using UtilityAI.Runtime.Data;
+using UtilityAI.Runtime.Engine;
 
 public static class HeadlessSimulationExample
 {
@@ -222,24 +222,24 @@ public static class HeadlessSimulationExample
 }
 ```
 
-In Editor scripts, pass `runner.History.ToChronologicalList()` to `UtilityDecisionExporter.ToJson(...)` or `UtilityDecisionExporter.ToCsv(...)` (namespace `Haru.UtilityAI.Editor.Export`).
+In Editor scripts, pass `runner.History.ToChronologicalList()` to `UtilityDecisionExporter.ToJson(...)` or `UtilityDecisionExporter.ToCsv(...)` (namespace `UtilityAI.Editor.Export`).
 
 ## Extension contracts and core API
 
 | Type | Namespace | Purpose | Built-in implementation |
 | :--- | :--- | :--- | :--- |
-| `UtilityConsiderationBase` | `Haru.UtilityAI.Runtime.Core` | Base class for normalized `[0..1]` input sampling and curve evaluation | `BlackboardFloatConsideration`, `BlackboardBoolConsideration`, `DistanceToTargetConsideration`, `CooldownReadinessConsideration`, `RandomNoiseConsideration`, `ConstantConsideration` |
-| `UtilityActionBase` | `Haru.UtilityAI.Runtime.Core` | Executable behavior action lifecycle (`OnEnter`, `OnTick`, `OnExit`) | `WaitAction`, `SetBlackboardFloatAction`, `DeltaBlackboardFloatAction`, `SetBlackboardBoolAction`, `MoveTowardsTargetAction`, `LogDebugAction` |
-| `IUtilityTargetProvider` | `Haru.UtilityAI.Runtime.Core` | Resolves per-behavior `TargetKey` strings to a `Transform` during scoring and execution | Implement on a sibling `MonoBehaviour` or pass to `UtilityBrainRunner` |
-| `ResponseCurve` | `Haru.UtilityAI.Runtime.Core` | Parametric `[0..1] -> [0..1]` curve evaluator with inversion and clamping | `Linear`, `Polynomial`, `Logistic`, `Logit`, `Step`, `CustomAnimationCurve` |
-| `UtilityBlackboard` | `Haru.UtilityAI.Runtime.Core` | Case-insensitive typed fact storage with change events and debug snapshots | `UtilityBlackboard` |
-| `UtilityContext` | `Haru.UtilityAI.Runtime.Core` | Shared evaluation context holding agent, target, timing, blackboard, and cooldowns | `UtilityContext` |
-| `UtilityBrainAsset` | `Haru.UtilityAI.Runtime.Data` | ScriptableObject holding behaviors, selection mode, cadence, and hysteresis | `UtilityBrainAsset` |
-| `UtilityBehaviorDefinition` | `Haru.UtilityAI.Runtime.Data` | Serializable behavior record with weight, cooldown, commitment lock, considerations, and action | `UtilityBehaviorDefinition` |
-| `UtilityScorer` | `Haru.UtilityAI.Runtime.Engine` | Pure-C# scorer implementing compensated aggregation, vetoes, hysteresis, and selection | `UtilityScorer` |
-| `UtilityBrainRunner` | `Haru.UtilityAI.Runtime.Engine` | Stateful cadence runner managing active action lifecycle and `DecisionRingBuffer` history | `UtilityBrainRunner` |
-| `UtilityAIAgent` | `Haru.UtilityAI.Runtime.Components` | Scene `MonoBehaviour` driving a brain, registering for live debugging, and drawing target gizmos | `UtilityAIAgent` |
-| `UtilityDecisionExporter` | `Haru.UtilityAI.Editor.Export` | Serializes `DecisionSnapshot` histories to JSON or RFC 4180 CSV | `UtilityDecisionExporter` |
+| `UtilityConsiderationBase` | `UtilityAI.Runtime.Core` | Base class for normalized `[0..1]` input sampling and curve evaluation | `BlackboardFloatConsideration`, `BlackboardBoolConsideration`, `DistanceToTargetConsideration`, `CooldownReadinessConsideration`, `RandomNoiseConsideration`, `ConstantConsideration` |
+| `UtilityActionBase` | `UtilityAI.Runtime.Core` | Executable behavior action lifecycle (`OnEnter`, `OnTick`, `OnExit`) | `WaitAction`, `SetBlackboardFloatAction`, `DeltaBlackboardFloatAction`, `SetBlackboardBoolAction`, `MoveTowardsTargetAction`, `LogDebugAction` |
+| `IUtilityTargetProvider` | `UtilityAI.Runtime.Core` | Resolves per-behavior `TargetKey` strings to a `Transform` during scoring and execution | Implement on a sibling `MonoBehaviour` or pass to `UtilityBrainRunner` |
+| `ResponseCurve` | `UtilityAI.Runtime.Core` | Parametric `[0..1] -> [0..1]` curve evaluator with inversion and clamping | `Linear`, `Polynomial`, `Logistic`, `Logit`, `Step`, `CustomAnimationCurve` |
+| `UtilityBlackboard` | `UtilityAI.Runtime.Core` | Case-insensitive typed fact storage with change events and debug snapshots | `UtilityBlackboard` |
+| `UtilityContext` | `UtilityAI.Runtime.Core` | Shared evaluation context holding agent, target, timing, blackboard, and cooldowns | `UtilityContext` |
+| `UtilityBrainAsset` | `UtilityAI.Runtime.Data` | ScriptableObject holding behaviors, selection mode, cadence, and hysteresis | `UtilityBrainAsset` |
+| `UtilityBehaviorDefinition` | `UtilityAI.Runtime.Data` | Serializable behavior record with weight, cooldown, commitment lock, considerations, and action | `UtilityBehaviorDefinition` |
+| `UtilityScorer` | `UtilityAI.Runtime.Engine` | Pure-C# scorer implementing compensated aggregation, vetoes, hysteresis, and selection | `UtilityScorer` |
+| `UtilityBrainRunner` | `UtilityAI.Runtime.Engine` | Stateful cadence runner managing active action lifecycle and `DecisionRingBuffer` history | `UtilityBrainRunner` |
+| `UtilityAIAgent` | `UtilityAI.Runtime.Components` | Scene `MonoBehaviour` driving a brain, registering for live debugging, and drawing target gizmos | `UtilityAIAgent` |
+| `UtilityDecisionExporter` | `UtilityAI.Editor.Export` | Serializes `DecisionSnapshot` histories to JSON or RFC 4180 CSV | `UtilityDecisionExporter` |
 
 ## Included samples
 

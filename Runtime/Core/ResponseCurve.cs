@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace Haru.UtilityAI.Runtime.Core
+namespace UtilityAI.Runtime.Core
 {
     /// <summary>
     /// Supported curve shapes evaluated by <see cref="ResponseCurve"/>.

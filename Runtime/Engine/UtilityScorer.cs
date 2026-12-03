@@ -1,10 +1,10 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
-using Haru.UtilityAI.Runtime.Core;
-using Haru.UtilityAI.Runtime.Data;
+using UtilityAI.Runtime.Core;
+using UtilityAI.Runtime.Data;
 
-namespace Haru.UtilityAI.Runtime.Engine
+namespace UtilityAI.Runtime.Engine
 {
     /// <summary>
     /// Pure-C# Utility AI scorer implementing Dave Mark's compensation factor, cooldown gating,

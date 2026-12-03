@@ -2,13 +2,13 @@
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
-using Haru.UtilityAI.Editor.UI;
-using Haru.UtilityAI.Runtime.Actions;
-using Haru.UtilityAI.Runtime.Considerations;
-using Haru.UtilityAI.Runtime.Core;
-using Haru.UtilityAI.Runtime.Data;
+using UtilityAI.Editor.UI;
+using UtilityAI.Runtime.Actions;
+using UtilityAI.Runtime.Considerations;
+using UtilityAI.Runtime.Core;
+using UtilityAI.Runtime.Data;
 
-namespace Haru.UtilityAI.Samples.SurvivalGuard
+namespace UtilityAI.Samples.SurvivalGuard
 {
     /// <summary>
     /// Editor utility generating a ready-to-inspect Survival Guard <see cref="UtilityBrainAsset"/> with four configured behaviors.

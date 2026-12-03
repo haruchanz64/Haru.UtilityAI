@@ -6,14 +6,14 @@ using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
-using Haru.UtilityAI.Editor.Export;
-using Haru.UtilityAI.Runtime.Components;
-using Haru.UtilityAI.Runtime.Considerations;
-using Haru.UtilityAI.Runtime.Core;
-using Haru.UtilityAI.Runtime.Data;
-using Haru.UtilityAI.Runtime.Engine;
+using UtilityAI.Editor.Export;
+using UtilityAI.Runtime.Components;
+using UtilityAI.Runtime.Considerations;
+using UtilityAI.Runtime.Core;
+using UtilityAI.Runtime.Data;
+using UtilityAI.Runtime.Engine;
 
-namespace Haru.UtilityAI.Editor.UI
+namespace UtilityAI.Editor.UI
 {
     /// <summary>
     /// Three-tab UI Toolkit EditorWindow providing brain authoring with live curve plotting,
@@ -922,7 +922,7 @@ namespace Haru.UtilityAI.Editor.UI
                 : UtilityDecisionExporter.ToCsv(history);
 
             File.WriteAllText(path, content);
-            Debug.Log($"[Haru.UtilityAI] Exported {history.Count} snapshot(s) to '{path}'.");
+            Debug.Log($"[UtilityAI] Exported {history.Count} snapshot(s) to '{path}'.");
         }
 
         /// <summary>

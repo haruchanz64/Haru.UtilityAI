@@ -1,11 +1,11 @@
 using System;
 using UnityEngine;
-using Haru.UtilityAI.Runtime.Core;
+using UtilityAI.Runtime.Core;
 
-namespace Haru.UtilityAI.Samples.SurvivalGuard
+namespace UtilityAI.Samples.SurvivalGuard
 {
     /// <summary>
-    /// Example custom consideration auto-discovered by TypeCache in Haru.UtilityAI.
+    /// Example custom consideration auto-discovered by TypeCache in UtilityAI.
     /// Computes urgency ratio = MissingHealth / MaxHealth so designers can shape heal and flee curves.
     /// </summary>
     [Serializable]

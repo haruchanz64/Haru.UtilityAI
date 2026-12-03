@@ -1,8 +1,8 @@
 using NUnit.Framework;
 using UnityEngine;
-using Haru.UtilityAI.Runtime.Core;
+using UtilityAI.Runtime.Core;
 
-namespace Haru.UtilityAI.Tests
+namespace UtilityAI.Tests
 {
     public sealed class ResponseCurveAndBlackboardTests
     {

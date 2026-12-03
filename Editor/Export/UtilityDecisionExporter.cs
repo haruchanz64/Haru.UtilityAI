@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.Text;
 using UnityEngine;
-using Haru.UtilityAI.Runtime.Core;
+using UtilityAI.Runtime.Core;
 
-namespace Haru.UtilityAI.Editor.Export
+namespace UtilityAI.Editor.Export
 {
     /// <summary>
     /// Exports decision history snapshots to JSON or CSV for QA traces and design review.

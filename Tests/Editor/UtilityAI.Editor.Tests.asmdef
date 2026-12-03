@@ -1,11 +1,11 @@
 {
-  "name": "Haru.UtilityAI.Editor.Tests",
-  "rootNamespace": "Haru.UtilityAI.Tests",
+  "name": "UtilityAI.Editor.Tests",
+  "rootNamespace": "UtilityAI.Tests",
   "references": [
     "UnityEngine.TestRunner",
     "UnityEditor.TestRunner",
-    "Haru.UtilityAI.Runtime",
-    "Haru.UtilityAI.Editor"
+    "UtilityAI.Runtime",
+    "UtilityAI.Editor"
   ],
   "includePlatforms": [
     "Editor"

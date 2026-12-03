@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace Haru.UtilityAI.Runtime.Core
+namespace UtilityAI.Runtime.Core
 {
     /// <summary>
     /// Execution status returned by <see cref="UtilityActionBase.OnTick"/> each runner step.
